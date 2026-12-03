@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://djfilthyrich.github.io/new-rhyme-cinema-site/sitemap.xml
